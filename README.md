@@ -26,6 +26,7 @@ This is my first git repository.
 | [0704-binary-search](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0832-flipping-an-image) |
 | [0875-koko-eating-bananas](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0912-sort-an-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Aditya-Kumar-0/CSEP/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Aditya-Kumar-0/CSEP/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/1480-running-sum-of-1d-array) |
@@ -51,11 +52,13 @@ This is my first git repository.
 | ------- |
 | [0169-majority-element](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0240-search-a-2d-matrix-ii) |
+| [0912-sort-an-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0268-missing-number) |
+| [0912-sort-an-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0912-sort-an-array) |
 | [2785-sort-vowels-in-a-string](https://github.com/Aditya-Kumar-0/CSEP/tree/master/2785-sort-vowels-in-a-string) |
 ## Counting
 |  |
@@ -272,4 +275,24 @@ This is my first git repository.
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0509-fibonacci-number) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
