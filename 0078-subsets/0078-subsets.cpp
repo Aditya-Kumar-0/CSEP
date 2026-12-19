@@ -1,7 +1,7 @@
 class Solution {
 public:
 
-    void subSequence(vector<int>arr, int index, int n, vector<int>temp,vector<vector<int>>&ans){
+    void subSequence(vector<int>arr, int index, int n, vector<int>&temp,vector<vector<int>>&ans){
     if(index==n){
         ans.push_back(temp);
         return;
@@ -11,6 +11,7 @@ public:
     //include
     temp.push_back(arr[index]);
     subSequence(arr,index+1,n,temp,ans);
+    temp.pop_back();
     }
 
     vector<vector<int>> subsets(vector<int>& nums) {
