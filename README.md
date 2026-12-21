@@ -9,6 +9,7 @@ This is my first git repository.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0046-permutations](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0078-subsets) |
@@ -304,5 +305,6 @@ This is my first git repository.
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Aditya-Kumar-0/CSEP/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
